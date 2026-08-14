@@ -4,7 +4,7 @@ import projects from "../data/project.json";
 
 export default function ProjectPage() {
   return (
-    <div className="md:p-10 p-5 w-full overflow-hidden text-white-muted">
+    <div className="md:p-10 p-5 max-w-[1740px] mx-auto w-full overflow-hidden text-white-muted">
 
 
       <h1 data-aos='fade-right' className="text-5xl font-semibold mb-10">

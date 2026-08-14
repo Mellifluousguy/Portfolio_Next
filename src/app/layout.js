@@ -70,15 +70,17 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en" className={space.variable}>
-      
+
       <body className="antialiased text-space overflow-x-hidden bg-dark-bg">
         {/* Animation On Scroll */}
         <AOSWrapper />
 
         {/* Layout */}
-        <div className="w-full min-h-screen animate-[glow_5s_infinite_alternate]">
-          <NavBar />
-          {children}
+        <div className=" min-h-screen animate-[glow_5s_infinite_alternate]">
+            <NavBar />
+          <div className="w-full mx-auto max-w-[1440px]">
+            {children}
+          </div>
         </div>
 
         {/* Load reCAPTCHA ONLY if really required */}

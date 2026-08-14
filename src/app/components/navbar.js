@@ -37,7 +37,7 @@ export default function NavBar() {
   `}
     >
       <div 
-        className={`flex ${!menuOpen ? 'backdrop-blur-none' : 'backdrop-blur-sm'} justify-between p-10 items-center w-lvw h-[10vh]`}>
+        className={`flex ${!menuOpen ? 'backdrop-blur-none' : 'backdrop-blur-sm'} justify-between p-10 items-center max-w-[1440px] mx-auto h-[10vh]`}>
         {/* Logo */}
         <Link href="/" className="flex items-center gap-2 text-green-glow">
           <Image src="/ico.svg" width={20} height={81} alt="logo" />

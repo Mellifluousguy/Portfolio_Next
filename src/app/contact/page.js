@@ -4,7 +4,7 @@ import { Mail, Instagram, Linkedin, Github } from "lucide-react";
 export default function contactPage() {
   const linkStyle = "flex items-center gap-2 hover:opacity-80 transition";
   return (
-    <div className="px-5 md:px-20 py-10 text-white-muted md:text-xl w-lvw">
+    <div className="px-5 md:px-5 py-10 text-white-muted md:text-xl w-full">
       <h1 data-aos='fade-down' className="text-6xl w-fit  mx-auto">Contact</h1>
       <h2 data-aos='fade-down' className="text-green-glow text-3xl mx-auto my-2 w-fit">Get In Touch</h2>
       <p data-aos='fade-up' className="text-center mb-5">Feel free to reach out to me via the form below or by email <br />mohitdeveloperg@gmail.com</p>
