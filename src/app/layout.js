@@ -1,13 +1,19 @@
-import { Space_Grotesk } from "next/font/google";
+import { Space_Grotesk, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import Script from "next/script";
 
 import AOSWrapper from "./components/AOSWrapper";
-import NavBar from "./components/navbar";
+import AppChrome from "./components/AppChrome";
 
 const space = Space_Grotesk({
   subsets: ["latin"],
   variable: "--font-space-grotesk",
+  display: "swap",
+});
+
+const jetbrainsMono = JetBrains_Mono({
+  subsets: ["latin"],
+  variable: "--font-jetbrains-mono",
   display: "swap",
 });
 
@@ -69,19 +75,12 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={space.variable}>
-
+    <html lang="en" className={`${space.variable} ${jetbrainsMono.variable}`}>
       <body className="antialiased text-space overflow-x-hidden bg-dark-bg">
         {/* Animation On Scroll */}
         <AOSWrapper />
 
-        {/* Layout */}
-        <div className=" min-h-screen animate-[glow_5s_infinite_alternate]">
-            <NavBar />
-          <div className="w-full mx-auto max-w-[1440px]">
-            {children}
-          </div>
-        </div>
+        <AppChrome>{children}</AppChrome>
 
         {/* Load reCAPTCHA ONLY if really required */}
         <Script
