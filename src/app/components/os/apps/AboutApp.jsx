@@ -124,14 +124,29 @@ export default function AboutApp({ onOpenApp, isLight }) {
 
       {/* Tab Body */}
       {tab === "overview" && (
-        <div className="flex flex-col gap-4 text-xs sm:text-sm leading-relaxed">
+        <div className="flex flex-col gap-3 text-xs sm:text-sm leading-relaxed">
           <p className="opacity-90">
             Every line of code I write serves a purpose — to design, develop,
-            and deliver powerful digital experiences users love. I enjoy turning
-            complex ideas into fast, accessible, and interactive web products.
+            and deliver powerful digital experiences that users love. I enjoy
+            turning complex ideas into fast, accessible, and interactive web
+            products that solve real-world problems.
+          </p>
+          <p className="opacity-85">
+            With a passion for full-stack development, I work across the
+            frontend and backend, building intuitive user interfaces, developing
+            robust APIs, managing databases, and integrating features that bring
+            ideas to life. I believe good development goes beyond making things
+            work — it&apos;s about writing clean, maintainable code, solving
+            problems efficiently, and continuously improving the user
+            experience.
+          </p>
+          <p className="opacity-85">
+            I&apos;m always exploring new technologies, experimenting with
+            ideas, and challenging myself to build better, smarter, and more
+            scalable digital solutions.
           </p>
           <div
-            className={`p-3.5 rounded-xl border ${borderCol} ${cardBg} flex items-center justify-between gap-3`}
+            className={`p-3.5 rounded-xl border ${borderCol} ${cardBg} flex items-center justify-between gap-3 mt-1`}
           >
             <div className="flex items-center gap-2.5">
               <Sparkles size={16} className="text-emerald-400 shrink-0" />
