@@ -17,7 +17,7 @@ const TRACKS = [
     title: "A Moment Apart",
     artist: "ODESZA",
     credit: "Music by ODESZA — A Moment Apart",
-    src: "/songs/A_moment_Apart_-_ODESZA_(mp3.pm).mp3",
+    src: "/api/song/1q5dUccVVicSKo0Alp5waCmCBvZPt2aKW",
     accent: "from-cyan-400 to-indigo-500",
   },
   {
@@ -25,7 +25,7 @@ const TRACKS = [
     title: "Experience",
     artist: "Ludovico Einaudi",
     credit: "Music by Ludovico Einaudi — Experience",
-    src: "/songs/Ludovico_Einaudi_-_Experience_Kizomba_dynamic_romantic_beat_hit_(mp3.pm).mp3",
+    src: "/api/song/1kzuVwOZPeszkyZV9QURp7HDR5Uea_fDm",
     accent: "from-amber-400 to-rose-500",
   },
   {
@@ -33,7 +33,7 @@ const TRACKS = [
     title: "Can You Hear The Music",
     artist: "Ludwig Göransson (Oppenheimer)",
     credit: "Music by Ludwig Göransson — Oppenheimer OST",
-    src: "/songs/openheimer.mp3",
+    src: "/api/song/1qsul6T22EbF1Jrtiz8YIw1P4SCnb6Wbr",
     accent: "from-emerald-400 to-sky-500",
   },
   {
@@ -41,7 +41,7 @@ const TRACKS = [
     title: "A Place Among The Stars",
     artist: "Hans Zimmer (Interstellar)",
     credit: "Music by Hans Zimmer — Interstellar OST",
-    src: "/songs/Hans_Zimmer_-_A_Place_Among_The_Stars_OST_Interstellar_(mp3.pm).mp3",
+    src: "/api/song/1LYXgteRaQ7RgiDS0-Xk98V1Qn6cbejNz",
     accent: "from-violet-400 to-fuchsia-500",
   },
 ];
